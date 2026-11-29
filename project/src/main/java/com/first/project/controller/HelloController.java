@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.RestController;
 
         @RequestMapping(value = "", method = RequestMethod.GET)
         public ResponseEntity<?> hello(){
+
             return new ResponseEntity<>("Hello World!", HttpStatus.OK);
         }
 

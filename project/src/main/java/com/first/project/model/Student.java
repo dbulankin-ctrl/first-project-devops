@@ -1,4 +1,4 @@
-package model;
+package com.first.project.model;
 
 import lombok.Getter;
 import lombok.Setter;
