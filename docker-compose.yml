@@ -1,11 +1,24 @@
-version: "3"
+#version: "3"
+#services:
+#  db:
+#    image: postgres
+#    environment:
+#      POSTGRES_PASSWORD: postgres
+#    ports:
+#      - 5432:5432
+#    volumes:
+#      - ./postgresdata:/var/lib/postgresql/
+#    privileged: true
+
 services:
   db:
-    image: postgres
+    image: postgres:16
     environment:
       POSTGRES_PASSWORD: postgres
     ports:
-      - 5432:5432
+      - "5432:5432"
     volumes:
-      - ./postgresdata:/var/lib/postgresql/
-    privileged: true
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
